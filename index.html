@@ -12,44 +12,46 @@
             transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
-        /* --- НОВЫЕ ЦВЕТОВЫЕ СХЕМЫ --- */
+        /* --- НОВЫЕ ЦВЕТОВЫЕ СХЕМЫ (основной цвет #7f1411) --- */
         :root {
             --shadow-color: rgba(0, 0, 0, 0.2);
         }
 
-        /* Светлая тема: молочный + нежно-мятный */
+        /* Светлая тема: белый + #7f1411 */
         [data-theme="light"] {
-            --bg-color: #E6D7BA;
-            --text-color: #3C2821;
-            --card-bg: rgba(255, 252, 245, 0.92);
-            --border-color: #8FA88F;
-            --shadow: rgba(60, 40, 33, 0.15);
-            --btn-bg: #B2CAB2;
-            --btn-hover-bg: #9CBC9C;
-            --btn-text: #3C2821;
-            --secondary-text: #5C4A3E;
-            --badge-bg: #F5EDDC;
-            --accent-glow: rgba(178, 202, 178, 0.3);
-            --modal-overlay: rgba(60, 40, 33, 0.75);
-            --bg-overlay: rgba(230, 215, 186, 0.85);
+            --bg-color: #FFFFFF;
+            --text-color: #7f1411;
+            --card-bg: rgba(255, 255, 255, 0.92);
+            --border-color: #7f1411;
+            --shadow: rgba(127, 20, 17, 0.2);
+            --shadow-color: rgba(127, 20, 17, 0.3);
+            --btn-bg: #7f1411;
+            --btn-hover-bg: #5e0f0d;
+            --btn-text: #FFFFFF;
+            --secondary-text: #7f1411;
+            --badge-bg: #FFFFFF;
+            --accent-glow: rgba(127, 20, 17, 0.3);
+            --modal-overlay: rgba(127, 20, 17, 0.85);
+            --bg-overlay: rgba(255, 255, 255, 0.85);
             --bg-image-url: url('https://ih1.redbubble.net/image.1807591863.8447/st,small,507x507-pad,600x600,f8f8f8.jpg');
         }
 
-        /* Темная тема: темно-шоколадный + мятный */
+        /* Темная тема: #7f1411 + белый */
         [data-theme="dark"] {
-            --bg-color: #3C2821;
-            --text-color: #E6D7BA;
-            --card-bg: rgba(50, 34, 28, 0.94);
-            --border-color: #B2CAB2;
-            --shadow: rgba(0, 0, 0, 0.5);
-            --btn-bg: #B2CAB2;
-            --btn-hover-bg: #9CBC9C;
-            --btn-text: #3C2821;
-            --secondary-text: #C4B49A;
-            --badge-bg: #4A3228;
-            --accent-glow: rgba(178, 202, 178, 0.2);
-            --modal-overlay: rgba(30, 20, 15, 0.9);
-            --bg-overlay: rgba(60, 40, 33, 0.8);
+            --bg-color: #7f1411;
+            --text-color: #FFFFFF;
+            --card-bg: rgba(94, 15, 13, 0.94);
+            --border-color: #FFFFFF;
+            --shadow: rgba(0, 0, 0, 0.6);
+            --shadow-color: rgba(0, 0, 0, 0.6);
+            --btn-bg: #FFFFFF;
+            --btn-hover-bg: #F2E8E7;
+            --btn-text: #7f1411;
+            --secondary-text: #FFFFFF;
+            --badge-bg: #994341;
+            --accent-glow: rgba(255, 255, 255, 0.3);
+            --modal-overlay: rgba(30, 5, 4, 0.9);
+            --bg-overlay: rgba(127, 20, 17, 0.8);
             --bg-image-url: url('https://avatars.mds.yandex.net/i?id=36d656363d45d516a3566811d213ead8_l-3592543-images-thumbs&n=13');
         }
 
@@ -62,7 +64,7 @@
             position: relative;
             background: var(--bg-color);
         }
-        
+
         /* Псевдоэлемент для фонового изображения с прозрачностью */
         body::before {
             content: "";
@@ -79,7 +81,7 @@
             pointer-events: none;
             z-index: 0;
         }
-        
+
         /* Контент поверх фона */
         .container {
             position: relative;
@@ -226,7 +228,7 @@
             backdrop-filter: blur(3px);
             transition: transform 0.2s cubic-bezier(0.2, 0.9, 0.4, 1.1), box-shadow 0.2s;
         }
-        
+
         .frame-block:hover {
             transform: translate(-2px, -2px);
             box-shadow: 12px 12px 0 var(--shadow-color);
@@ -533,7 +535,7 @@
             if (btnNo) {
                 btnNo.addEventListener('click', () => {
                     document.body.innerHTML = '';
-                    document.write('<html><head><title>Ошибка</title><style>body{background:#3C2821;color:#E6D7BA;display:flex;align-items:center;justify-content:center;height:100vh;font-family:monospace;font-size:2rem;text-align:center;}</style></head><body>КРИТИЧЕСКАЯ ОШИБКА 💀</body></html>');
+                    document.write('<html><head><title>Ошибка</title><style>body{background:#7f1411;color:#FFFFFF;display:flex;align-items:center;justify-content:center;height:100vh;font-family:monospace;font-size:2rem;text-align:center;}</style></head><body>КРИТИЧЕСКАЯ ОШИБКА 💀</body></html>');
                     setTimeout(() => {
                         window.close();
                     }, 1500);
@@ -554,14 +556,14 @@
                     toggle.textContent = theme === 'dark' ? '☀️' : '🌙';
                 }
             }
-            
+
             const savedTheme = localStorage.getItem('siteTheme');
             if (savedTheme === 'dark' || savedTheme === 'light') {
                 setTheme(savedTheme);
             } else {
                 setTheme('dark'); // По умолчанию темная тема
             }
-            
+
             const themeToggle = document.getElementById('themeToggleBtn');
             if (themeToggle) {
                 themeToggle.addEventListener('click', () => {
