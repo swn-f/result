@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Итоговая работа Бердниковой Анны | Курс НаДиП</title>
+    <title>Итоговая работа Бердниковой Анны Денисовны | Курс НаДиП</title>
     <style>
         * {
             margin: 0;
@@ -12,7 +12,7 @@
             transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
         }
 
-        /* --- НОВЫЕ ЦВЕТОВЫЕ СХЕМЫ (основной цвет #7f1411) --- */
+        /* --- ЦВЕТОВЫЕ СХЕМЫ (основной цвет #7f1411) --- */
         :root {
             --shadow-color: rgba(0, 0, 0, 0.2);
         }
@@ -21,9 +21,9 @@
         [data-theme="light"] {
             --bg-color: #FFFFFF;
             --text-color: #7f1411;
-            --card-bg: rgba(255, 255, 255, 0.92);
+            --card-bg: rgba(255, 255, 255, 0.94);
             --border-color: #7f1411;
-            --shadow: rgba(127, 20, 17, 0.2);
+            --shadow: rgba(127, 20, 17, 0.25);
             --shadow-color: rgba(127, 20, 17, 0.3);
             --btn-bg: #7f1411;
             --btn-hover-bg: #5e0f0d;
@@ -32,27 +32,23 @@
             --badge-bg: #FFFFFF;
             --accent-glow: rgba(127, 20, 17, 0.3);
             --modal-overlay: rgba(127, 20, 17, 0.85);
-            --bg-overlay: rgba(255, 255, 255, 0.85);
-            --bg-image-url: url('https://ih1.redbubble.net/image.1807591863.8447/st,small,507x507-pad,600x600,f8f8f8.jpg');
         }
 
-        /* Темная тема: #7f1411 + белый */
+        /* Тёмная тема: чёрный + #7f1411 */
         [data-theme="dark"] {
-            --bg-color: #7f1411;
-            --text-color: #FFFFFF;
-            --card-bg: rgba(94, 15, 13, 0.94);
-            --border-color: #FFFFFF;
-            --shadow: rgba(0, 0, 0, 0.6);
-            --shadow-color: rgba(0, 0, 0, 0.6);
-            --btn-bg: #FFFFFF;
-            --btn-hover-bg: #F2E8E7;
-            --btn-text: #7f1411;
-            --secondary-text: #FFFFFF;
-            --badge-bg: #994341;
-            --accent-glow: rgba(255, 255, 255, 0.3);
-            --modal-overlay: rgba(30, 5, 4, 0.9);
-            --bg-overlay: rgba(127, 20, 17, 0.8);
-            --bg-image-url: url('https://avatars.mds.yandex.net/i?id=36d656363d45d516a3566811d213ead8_l-3592543-images-thumbs&n=13');
+            --bg-color: #000000;
+            --text-color: #7f1411;
+            --card-bg: rgba(20, 20, 20, 0.94);
+            --border-color: #7f1411;
+            --shadow: rgba(0, 0, 0, 0.8);
+            --shadow-color: rgba(127, 20, 17, 0.6);
+            --btn-bg: #7f1411;
+            --btn-hover-bg: #a51b17;
+            --btn-text: #FFFFFF;
+            --secondary-text: #7f1411;
+            --badge-bg: #1a0a09;
+            --accent-glow: rgba(127, 20, 17, 0.4);
+            --modal-overlay: rgba(0, 0, 0, 0.92);
         }
 
         body {
@@ -65,24 +61,7 @@
             background: var(--bg-color);
         }
 
-        /* Псевдоэлемент для фонового изображения с прозрачностью */
-        body::before {
-            content: "";
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-image: var(--bg-image-url);
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            opacity: 0.25;
-            pointer-events: none;
-            z-index: 0;
-        }
-
-        /* Контент поверх фона */
+        /* Контент */
         .container {
             position: relative;
             z-index: 1;
@@ -355,7 +334,6 @@
             box-shadow: 6px 6px 0 var(--shadow-color);
         }
 
-        /* Адаптив */
         @media (max-width: 680px) {
             .project-link {
                 white-space: normal;
@@ -426,9 +404,9 @@
     <!-- МОДАЛЬНОЕ ОКНО "ВАМ ИНТЕРЕСНО?" -->
     <div id="decisionModal" class="decision-modal">
         <div class="modal-content">
-            <div class="modal-question">вам интересно?</div>
+            <div class="modal-question">Добро пожаловать на мой сайт!!1</div>
             <div class="modal-buttons">
-                <button id="btnYes" class="modal-btn">даа</button>
+                <button id="btnYes" class="modal-btn">окк</button>
                 <button id="btnNo" class="modal-btn">нет.</button>
             </div>
         </div>
@@ -446,13 +424,27 @@
 
     <!-- ОСНОВНОЙ КОНТЕНТ -->
     <div id="mainContent">
-        <button class="theme-toggle" id="themeToggleBtn" aria-label="Переключить тему">🌙</button>
+        <button class="theme-toggle" id="themeToggleBtn" aria-label="Переключить тему">🥀</button>
         <div class="container">
             <div class="main-header">
-                <h1>ИТОГОВАЯ РАБОТА<br>БЕРДНИКОВОЙ АННЫ<br>ПОСЛЕ ИЗУЧЕНИЯ КУРСА НАДиП</h1>
+                <h1>Итоговая работа<br>Бердниковой Анны<br>после полного изучения курса от НаДиП.</h1>
             </div>
 
-            <!-- Проекты -->
+            <!-- Приложения (перенесено наверх) -->
+            <div class="frame-block apps-section" style="text-align: center;">
+                <p class="section-title">Приложения, в которых я работала больше всего...</p>
+                <div class="apps-grid">
+                    <span class="app-link">UNITY</span>
+                    <span class="app-link">FIGMA</span>
+                    <span class="app-link">ROBLOX STUDIO</span>
+                    <span class="app-link">GITHUB PAGES</span>
+                    <span class="app-link">KRITA</span>
+                    <span class="app-link">POWER POINT</span>
+                    <span class="app-link">ADOBE PHOTOSHOP</span>
+                </div>
+            </div>
+
+            <!-- Проекты (перенесено вниз) -->
             <div class="frame-block projects-frame">
                 <p class="projects-subtitle">Проекты - мой главный опыт</p>
                 <h2>МОИ ПРОЕКТЫ</h2>
@@ -466,20 +458,6 @@
                     <a href="https://nrostomentos.github.io/startfour/" class="project-link" target="_blank" rel="noopener">О НАДиП</a>
                     <a href="https://swn-f.github.io/test/" class="project-link" target="_blank" rel="noopener">Тест</a>
                     <a href="https://swn-f.github.io/python/" class="project-link" target="_blank" rel="noopener">О Phyton</a>
-                </div>
-            </div>
-
-            <!-- Приложения -->
-            <div class="frame-block apps-section" style="text-align: center;">
-                <p class="section-title">Приложения, в которых я работала больше всего...</p>
-                <div class="apps-grid">
-                    <span class="app-link">UNITY</span>
-                    <span class="app-link">FIGMA</span>
-                    <span class="app-link">ROBLOX STUDIO</span>
-                    <span class="app-link">GITHUB PAGES</span>
-                    <span class="app-link">KRITA</span>
-                    <span class="app-link">POWER POINT</span>
-                    <span class="app-link">ADOBE PHOTOSHOP</span>
                 </div>
             </div>
 
@@ -535,7 +513,7 @@
             if (btnNo) {
                 btnNo.addEventListener('click', () => {
                     document.body.innerHTML = '';
-                    document.write('<html><head><title>Ошибка</title><style>body{background:#7f1411;color:#FFFFFF;display:flex;align-items:center;justify-content:center;height:100vh;font-family:monospace;font-size:2rem;text-align:center;}</style></head><body>КРИТИЧЕСКАЯ ОШИБКА 💀</body></html>');
+                    document.write('<html><head><title>Ошибка</title><style>body{background:#000000;color:#7f1411;display:flex;align-items:center;justify-content:center;height:100vh;font-family:monospace;font-size:2rem;text-align:center;}</style></head><body>КРИТИЧЕСКАЯ ОШИБКА 💀</body></html>');
                     setTimeout(() => {
                         window.close();
                     }, 1500);
@@ -553,7 +531,8 @@
                 localStorage.setItem('siteTheme', theme);
                 const toggle = document.getElementById('themeToggleBtn');
                 if (toggle) {
-                    toggle.textContent = theme === 'dark' ? '☀️' : '🌙';
+                    // Тёмная тема → роза, светлая → засохшая роза
+                    toggle.textContent = theme === 'dark' ? '🌹' : '🥀';
                 }
             }
 
@@ -561,7 +540,7 @@
             if (savedTheme === 'dark' || savedTheme === 'light') {
                 setTheme(savedTheme);
             } else {
-                setTheme('dark'); // По умолчанию темная тема
+                setTheme('dark'); // По умолчанию тёмная тема
             }
 
             const themeToggle = document.getElementById('themeToggleBtn');
@@ -574,7 +553,7 @@
                 });
             }
 
-            // Бусти-кнопка (вместо "Контакта") — добавляем внизу
+            // Бусти-кнопка
             const footerLinks = document.querySelector('.footer-links');
             if (footerLinks) {
                 const boostyLink = document.createElement('a');
