@@ -391,12 +391,60 @@
             font-style: italic;
         }
 
+        /* --- ФИНАЛЬНАЯ КНОПКА ПЕРЕХОДА НА ДИПЛОМ --- */
+        .diplom-block {
+            text-align: center;
+            padding: 36px 20px 40px;
+        }
+
+        .diplom-label {
+            text-align: center;
+            font-size: 0.95rem;
+            color: var(--secondary-text);
+            margin-bottom: 16px;
+            font-style: italic;
+            font-family: monospace;
+        }
+
+        .diplom-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: var(--btn-bg);
+            color: var(--btn-text);
+            padding: 18px 48px;
+            border-radius: 60px;
+            font-weight: 900;
+            font-size: 1.2rem;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-family: 'Impact', 'Arial Black', monospace;
+            border: 3px solid var(--border-color);
+            box-shadow: 6px 6px 0 var(--shadow-color);
+            transition: 0.08s linear;
+            white-space: nowrap;
+        }
+
+        .diplom-link:hover {
+            background: var(--btn-hover-bg);
+            transform: translate(-3px, -3px);
+            box-shadow: 10px 10px 0 var(--shadow-color);
+        }
+
+        .diplom-link:active {
+            transform: translate(2px, 2px);
+            box-shadow: 3px 3px 0 var(--shadow-color);
+        }
+
         @media (max-width: 720px) {
             .main-header h1 { font-size: 1.8rem; }
             .header-sub { font-size: 0.9rem; }
             .frame-block { padding: 20px 16px; }
             .theme-toggle { width: 48px; height: 48px; font-size: 1.5rem; top: 12px; right: 12px; }
             .modal-question { font-size: 1.5rem; }
+            .diplom-link { padding: 14px 28px; font-size: 1rem; letter-spacing: 1px; }
         }
     </style>
 </head>
@@ -430,7 +478,7 @@
                 <h1>Итоговая работа<br>Бердниковой Анны<br>после полного изучения курса от НаДиП.</h1>
             </div>
 
-            <!-- Приложения (перенесено наверх) -->
+            <!-- Приложения -->
             <div class="frame-block apps-section" style="text-align: center;">
                 <p class="section-title">Приложения, в которых я работала больше всего...</p>
                 <div class="apps-grid">
@@ -444,7 +492,7 @@
                 </div>
             </div>
 
-            <!-- Проекты (перенесено вниз) -->
+            <!-- Проекты -->
             <div class="frame-block projects-frame">
                 <p class="projects-subtitle">Проекты - мой главный опыт</p>
                 <h2>МОИ ПРОЕКТЫ</h2>
@@ -470,6 +518,12 @@
                 <div class="small-note">
                     итоговая работа | курс НАДиП | Анна Бердникова
                 </div>
+            </div>
+
+            <!-- ФИНАЛЬНАЯ КНОПКА ПЕРЕХОДА НА САЙТ /diplom/ -->
+            <div class="frame-block diplom-block">
+                <p class="diplom-label">а вот и главный результат всего курса →</p>
+                <a href="https://swn-f.github.io/diplom/" class="diplom-link" target="_blank" rel="noopener">🚀 Перейти на сайт</a>
             </div>
         </div>
     </div>
@@ -509,7 +563,7 @@
                 });
             }
 
-            // По нажатию "НЕТ" — выдаем ошибку и закрываем вкладку
+            // По нажатию "НЕТ" — выдаем ошибку
             if (btnNo) {
                 btnNo.addEventListener('click', () => {
                     document.body.innerHTML = '';
@@ -531,7 +585,6 @@
                 localStorage.setItem('siteTheme', theme);
                 const toggle = document.getElementById('themeToggleBtn');
                 if (toggle) {
-                    // Тёмная тема → роза, светлая → засохшая роза
                     toggle.textContent = theme === 'dark' ? '🌹' : '🥀';
                 }
             }
@@ -540,7 +593,7 @@
             if (savedTheme === 'dark' || savedTheme === 'light') {
                 setTheme(savedTheme);
             } else {
-                setTheme('dark'); // По умолчанию тёмная тема
+                setTheme('dark');
             }
 
             const themeToggle = document.getElementById('themeToggleBtn');
